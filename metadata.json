@@ -1,0 +1,6 @@
+{
+  "name": "Dicksword Native Preview",
+  "description": "Interactive browser preview and C# code fix workbench for the Dicksword Native P2P voice, screen-share, and chat desktop app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
